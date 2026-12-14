@@ -17,7 +17,7 @@
 
 **Snipshot** turns raw screenshots into polished, share-ready visuals. Capture any screen, region, or window, frame the shot in an editorial mockup, annotate it, and export locally — without leaving your desktop.
 
-This repository hosts **Windows release binaries and auto-updates**. Application source is private.
+This repository hosts **Windows release binaries and auto-updates**. The source lives in [fabwaseem/snipshot-v2](https://github.com/fabwaseem/snipshot-v2); the website is [snipshot-alpha.vercel.app](https://snipshot-alpha.vercel.app).
 
 ## Download
 
@@ -87,4 +87,4 @@ Optional catalog background images may load from the network when you choose tha
 
 ## License
 
-Proprietary. All rights reserved.
+[MIT](https://github.com/fabwaseem/snipshot-v2/blob/main/LICENSE). Built by [Waseem Anjum](https://fabwaseem.com).
